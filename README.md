@@ -1,6 +1,6 @@
 # Projeto-de-Análise-de-Retenção-de-Clientes
 
-Análise de Churn e Retenção de Clientes (Excel & Power BI)
+Análise de Retenção de Clientes (Excel & Power BI)
 Este projeto consiste em um pipeline de dados completo para análise da rotatividade de clientes. O foco foi transformar uma base bruta com inconsistências em um dashboard estratégico para tomada de decisão.
 
 Ferramentas e Técnicas
